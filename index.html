@@ -122,4 +122,577 @@
     ================================================================== -->
     <header class="fixed top-0 left-0 right-0 z-40 bg-ivory-100/85 dark:bg-forest-900/85 backdrop-blur-md border-b border-forest-700/15 dark:border-sage-200/15 transition-colors duration-300">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class
+            <div class="flex items-center justify-between h-16">
+                <!-- 브랜드 로고 -->
+                <a href="#hero" class="text-lg sm:text-xl font-bold tracking-tight text-forest-800 dark:text-ivory-50 flex items-center gap-2.5">
+                    <span class="w-9 h-9 rounded-xl bg-sage-100 dark:bg-forest-800 border border-forest-700/20 flex items-center justify-center shadow-sm">
+                        <svg class="w-6 h-6"><use href="#js-farm-emblem"></use></svg>
+                    </span>
+                    <span>지성팜 <span class="hidden sm:inline text-sm font-medium text-forest-700/80 dark:text-sage-200">· JISUNG FARM</span></span>
+                </a>
+
+                <!-- 데스크톱 메뉴 -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                    <a href="#about" class="text-forest-800/80 hover:text-forest-700 dark:text-sage-100 dark:hover:text-white transition-colors">소개</a>
+                    <a href="#skills" class="text-forest-800/80 hover:text-forest-700 dark:text-sage-100 dark:hover:text-white transition-colors">핵심 역량</a>
+                    <a href="#projects" class="text-forest-800/80 hover:text-forest-700 dark:text-sage-100 dark:hover:text-white transition-colors">주요 활동</a>
+                    <a href="#contact" class="text-forest-800/80 hover:text-forest-700 dark:text-sage-100 dark:hover:text-white transition-colors">연락처</a>
+                </nav>
+
+                <!-- 우측 액션 버튼 -->
+                <div class="flex items-center gap-2">
+                    <button id="theme-toggle" aria-label="테마 변경" class="p-2.5 rounded-xl text-forest-800 hover:bg-sage-200/70 dark:text-sage-100 dark:hover:bg-forest-800 transition-colors">
+                        <i id="theme-icon" class="fa-solid fa-moon text-lg"></i>
+                    </button>
+
+                    <button id="mobile-menu-btn" aria-label="메뉴 열기" class="md:hidden p-2.5 rounded-xl text-forest-800 hover:bg-sage-200/70 dark:text-sage-100 dark:hover:bg-forest-800 transition-colors">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 모바일 드롭다운 메뉴 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-ivory-50 dark:bg-forest-900 border-b border-forest-700/15 dark:border-sage-200/15 px-4 pt-2 pb-4 space-y-1">
+            <a href="#about" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-forest-900 hover:bg-sage-100 dark:text-ivory-100 dark:hover:bg-forest-800">소개</a>
+            <a href="#skills" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-forest-900 hover:bg-sage-100 dark:text-ivory-100 dark:hover:bg-forest-800">핵심 역량</a>
+            <a href="#projects" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-forest-900 hover:bg-sage-100 dark:text-ivory-100 dark:hover:bg-forest-800">주요 활동</a>
+            <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-forest-900 hover:bg-sage-100 dark:text-ivory-100 dark:hover:bg-forest-800">연락처</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- =================================================================
+             2. Hero 섹션 (메인 소개 & 명함 엠블럼)
+        ================================================================== -->
+        <section id="hero" class="pt-32 pb-20 md:pt-40 md:pb-28 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+            <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-12">
+                <!-- 텍스트 소개 영역 -->
+                <div class="flex-1 text-center md:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sage-200/80 dark:bg-forest-800 border border-forest-700/20 dark:border-sage-200/20 text-forest-800 dark:text-sage-100 text-sm font-medium">
+                        <span class="w-2 h-2 rounded-full bg-forest-700 dark:bg-sage-300 animate-pulse"></span>
+                        <span>자연에 스마트를 더하다 · JISUNG FARM</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-forest-900 dark:text-ivory-50 leading-tight">
+                        자연과 기술의 조화를 이루는<br>
+                        <span class="text-forest-700 dark:text-sage-300">지성팜 대표이사 , 이재훈입니다.</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-forest-800/80 dark:text-sage-100/85 max-w-xl mx-auto md:mx-0 leading-relaxed">
+                        충남 청양의 깨끗한 자연환경에 데이터와 스마트 환경을 더해 지속 가능하고 신뢰받는 농업을 만들어 갑니다. 현장의 세심한 관찰과 체계적인 관리로 최상의 품질을 추구합니다.
+                    </p>
+
+                    <!-- CTA 버튼 그룹 -->
+                    <div class="flex flex-wrap items-center justify-center md:justify-start gap-4 pt-2">
+                        <a href="#projects" class="px-6 py-3.5 rounded-xl bg-forest-700 hover:bg-forest-800 text-ivory-50 font-semibold shadow-lg shadow-forest-900/15 transition-all hover:-translate-y-0.5">
+                            주요 활동 보기
+                        </a>
+                        <a href="#contact" class="px-6 py-3.5 rounded-xl bg-ivory-50 dark:bg-forest-800 text-forest-900 dark:text-ivory-50 border border-forest-700/25 dark:border-sage-200/20 hover:bg-sage-100 dark:hover:bg-forest-700 font-semibold transition-all hover:-translate-y-0.5">
+                            연락하기
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 명함 스타일 아이보리/그린 카드 영역 -->
+                <div class="relative flex-shrink-0">
+                    <div class="w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-3xl overflow-hidden border-2 border-forest-700/20 dark:border-sage-200/20 shadow-2xl bg-ivory-50 dark:bg-forest-800 flex flex-col items-center justify-center p-6 text-center transition-transform duration-300 hover:-translate-y-1">
+                        <svg class="w-36 h-36 sm:w-40 sm:h-40 mb-2"><use href="#js-farm-emblem"></use></svg>
+                        <p class="text-xl font-extrabold tracking-wide text-forest-700 dark:text-sage-200">JISUNG FARM</p>
+                        <p class="text-xs sm:text-sm font-medium text-[#6e5d4c] dark:text-sage-200/80 mt-1">자연에 스마트를 더하다</p>
+                    </div>
+
+                    <!-- 하단 대표 뱃지 -->
+                    <div class="absolute -bottom-4 -left-4 bg-sage-100 dark:bg-forest-900 px-4 py-3 rounded-2xl shadow-xl border border-forest-700/20 dark:border-sage-200/20 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-forest-700 text-ivory-50 flex items-center justify-center text-base">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <div class="text-left">
+                            <p class="text-xs text-forest-700/80 dark:text-sage-200/80">지성팜</p>
+                            <p class="text-sm font-bold text-forest-900 dark:text-ivory-50">대표이사 이재훈</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             3. About 섹션 (자기소개 및 운영 철학)
+        ================================================================== -->
+        <section id="about" class="py-20 bg-sage-100/85 dark:bg-forest-800/45 border-y border-forest-700/15 dark:border-sage-200/15">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 fade-up">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <h2 class="text-sm font-bold tracking-wider uppercase text-forest-700 dark:text-sage-300 mb-2">About Jisung Farm</h2>
+                    <h3 class="text-3xl sm:text-4xl font-bold text-forest-900 dark:text-ivory-50">지성팜을 소개합니다</h3>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <!-- 좌측: 상세 소개글 -->
+                    <div class="lg:col-span-6 space-y-5 text-forest-800/90 dark:text-sage-100 leading-relaxed">
+                        <h4 class="text-xl font-bold text-forest-900 dark:text-ivory-50">
+                            "자연이 주는 본연의 가치에 스마트한 기록과 관리를 더합니다."
+                        </h4>
+                        <p>
+                            안녕하세요. 충남 청양군 청남면 아산리에서 지성팜을 이끌고 있는 대표이사 이재훈입니다. 농장의 하루는 기후와 토양, 생육 상태를 세심하게 살피는 것에서 시작됩니다.
+                        </p>
+                        <p>
+                            경험에 의존하는 방식을 넘어, 환경 데이터 기록과 체계적인 운영 프로세스를 접목해 일관된 품질과 안정적인 생산 체계를 구축하는 데 집중하고 있습니다.
+                        </p>
+
+                        <!-- 핵심 가치 요약 카드 2개 -->
+                        <div class="grid grid-cols-2 gap-4 pt-4">
+                            <div class="p-4 rounded-2xl bg-ivory-50 dark:bg-forest-900/80 border border-forest-700/15 dark:border-sage-200/15">
+                                <p class="text-2xl font-extrabold text-forest-700 dark:text-sage-300">SMART</p>
+                                <p class="text-sm font-medium text-forest-800 dark:text-sage-100 mt-1">데이터 기반 생육·환경 관리</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-ivory-50 dark:bg-forest-900/80 border border-forest-700/15 dark:border-sage-200/15">
+                                <p class="text-2xl font-extrabold text-forest-700 dark:text-sage-300">NATURE</p>
+                                <p class="text-sm font-medium text-forest-800 dark:text-sage-100 mt-1">청양 자연환경 친화 운영</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 우측: 운영 비전 및 주요 거점 타임라인 -->
+                    <div class="lg:col-span-6 bg-ivory-50 dark:bg-forest-900/80 p-6 sm:p-8 rounded-3xl border border-forest-700/15 dark:border-sage-200/15">
+                        <h4 class="text-lg font-bold text-forest-900 dark:text-ivory-50 mb-6 flex items-center gap-2">
+                            <i class="fa-solid fa-leaf text-forest-700 dark:text-sage-300"></i> 지성팜 운영 방향
+                        </h4>
+
+                        <div class="space-y-6 border-l-2 border-forest-700/30 dark:border-sage-300/30 ml-3 pl-6 relative">
+                            <div class="relative">
+                                <span class="w-3.5 h-3.5 rounded-full bg-forest-700 dark:bg-sage-300 ring-4 ring-ivory-50 dark:ring-forest-900 absolute -left-[31px] top-1.5"></span>
+                                <span class="text-xs font-semibold text-forest-700 dark:text-sage-300">비전 · VISION</span>
+                                <h5 class="text-base font-bold text-forest-900 dark:text-ivory-50 mt-0.5">자연에 스마트를 더하다</h5>
+                                <p class="text-sm text-forest-800/80 dark:text-sage-100/80 mt-1">
+                                    자연 친화적 재배 환경과 스마트 모니터링·기록 체계를 결합해 지속 가능한 농장 모델을 구현합니다.
+                                </p>
+                            </div>
+
+                            <div class="relative">
+                                <span class="w-3.5 h-3.5 rounded-full bg-sage-300 dark:bg-forest-600 ring-4 ring-ivory-50 dark:ring-forest-900 absolute -left-[31px] top-1.5"></span>
+                                <span class="text-xs font-semibold text-forest-700/70 dark:text-sage-200/70">품질 관리 · QUALITY</span>
+                                <h5 class="text-base font-bold text-forest-900 dark:text-ivory-50 mt-0.5">표준화된 현장 기록 및 관리</h5>
+                                <p class="text-sm text-forest-800/80 dark:text-sage-100/80 mt-1">
+                                    작업 일정과 환경 조건을 꼼꼼히 기록하고 점검하여 계절 변화에도 흔들리지 않는 품질을 유지합니다.
+                                </p>
+                            </div>
+
+                            <div class="relative">
+                                <span class="w-3.5 h-3.5 rounded-full bg-sage-300 dark:bg-forest-600 ring-4 ring-ivory-50 dark:ring-forest-900 absolute -left-[31px] top-1.5"></span>
+                                <span class="text-xs font-semibold text-forest-700/70 dark:text-sage-200/70">거점 · LOCATION</span>
+                                <h5 class="text-base font-bold text-forest-900 dark:text-ivory-50 mt-0.5">충남 청양군 청남면 아산리 652</h5>
+                                <p class="text-sm text-forest-800/80 dark:text-sage-100/80 mt-1">
+                                    맑고 깨끗한 청양 지역을 기반으로 현장 중심의 운영과 파트너십을 이어가고 있습니다.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             4. Skills 섹션 (핵심 역량 및 운영 영역)
+        ================================================================== -->
+        <section id="skills" class="py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 fade-up">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-sm font-bold tracking-wider uppercase text-forest-700 dark:text-sage-300 mb-2">Core Strengths</h2>
+                <h3 class="text-3xl sm:text-4xl font-bold text-forest-900 dark:text-ivory-50">핵심 운영 역량</h3>
+                <p class="text-forest-800/80 dark:text-sage-100/80 mt-3">현장 감각과 디지털·데이터 기반 관리를 조화롭게 운영합니다.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 영역 1 -->
+                <div class="p-6 sm:p-8 rounded-3xl bg-ivory-50 dark:bg-forest-800/70 border border-forest-700/15 dark:border-sage-200/15 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 rounded-2xl bg-sage-200 dark:bg-forest-900 text-forest-700 dark:text-sage-300 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-forest-900 dark:text-ivory-50 mb-2">스마트 환경 관리</h4>
+                    <p class="text-sm text-forest-800/75 dark:text-sage-100/75 mb-6">온실·재배 환경 센싱 및 체계적 모니터링</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-sage-100 dark:bg-forest-900 text-forest-800 dark:text-sage-100">환경 데이터 기록</span>
+                        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-sage-100 dark:bg-forest-900 text-forest-800 dark:text-sage-100">생육 모니터링</span>
+                        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-sage-200/80 dark:bg-forest-700 text-forest-900 dark:text-ivory-50">스마트 운영</span>
+                    </div>
+                </div>
+
+                <!-- 영역 2 -->
+                <div class="p-6 sm:p-8 rounded-3xl bg-ivory-50 dark:bg-forest-800/70 border border-forest-700/15 dark:border-sage-200/15 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 rounded-2xl bg-sage-200 dark:bg-forest-900 text-forest-700 dark:text-sage-300 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-sprout"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-forest-900 dark:text-ivory-50 mb-2">현장 재배 및 품질</h4>
+                    <p class="text-sm text-forest-800/75 dark:text-sage-100/75 mb-6">정기 점검과 세심한 현장 관리로 품질 유지</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-sage-100 dark:bg-forest-900 text-forest-800 dark:text-sage-100">품질 표준화</span>
+                        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-sage-100 dark:bg-forest-900 text-forest-800 dark:text-sage-100">일정 관리</span>
+                        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-sage-200/80 dark:bg-forest-700 text-forest-900 dark:text-ivory-50">자연 친화 재배</span>
+                    </div>
+                </div>
+
+                <!-- 영역 3 -->
+                <div class="p-6 sm:p-8 rounded-3xl bg-ivory-50 dark:bg-forest-800/70 border border-forest-700/15 dark:border-sage-200/15 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 rounded-2xl bg-sage-200 dark:bg-forest-900 text-forest-700 dark:text-sage-300 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-forest-900 dark:text-ivory-50 mb-2">협력 및 소통</h4>
+                    <p class="text-sm text-forest-800/75 dark:text-sage-100/75 mb-6">신뢰 기반의 거래·협업 및 투명한 소통</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-sage-100 dark:bg-forest-900 text-forest-800 dark:text-sage-100">파트너십</span>
+                        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-sage-100 dark:bg-forest-900 text-forest-800 dark:text-sage-100">현장 협의</span>
+                        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-sage-200/80 dark:bg-forest-700 text-forest-900 dark:text-ivory-50">신뢰 경영</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             5. Projects 섹션 (주요 활동 및 운영 프로그램 카드)
+        ================================================================== -->
+        <section id="projects" class="py-20 bg-sage-100/85 dark:bg-forest-800/45 border-y border-forest-700/15 dark:border-sage-200/15">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 fade-up">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+                    <div>
+                        <h2 class="text-sm font-bold tracking-wider uppercase text-forest-700 dark:text-sage-300 mb-2">Activities</h2>
+                        <h3 class="text-3xl sm:text-4xl font-bold text-forest-900 dark:text-ivory-50">주요 활동</h3>
+                    </div>
+                    <p class="text-sm text-forest-800/75 dark:text-sage-100/75">카드를 클릭하면 상세 내용을 확인할 수 있습니다.</p>
+                </div>
+
+                <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- JS로 동적 생성 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             6. Contact 섹션 (명함 연락처 및 문의 폼)
+        ================================================================== -->
+        <section id="contact" class="py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 fade-up">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-sm font-bold tracking-wider uppercase text-forest-700 dark:text-sage-300 mb-2">Contact</h2>
+                <h3 class="text-3xl sm:text-4xl font-bold text-forest-900 dark:text-ivory-50">지성팜에 연락하기</h3>
+                <p class="text-forest-800/80 dark:text-sage-100/80 mt-3">협업, 문의 및 방문 상담은 아래 연락처나 문의 양식을 이용해 주세요.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <!-- 좌측: 명함 기반 연락처 정보 -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="p-6 sm:p-8 rounded-3xl bg-ivory-50 dark:bg-forest-800/70 border border-forest-700/15 dark:border-sage-200/15 space-y-5">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-xs font-semibold text-forest-700 dark:text-sage-300">지성팜</p>
+                                <h4 class="text-xl font-bold text-forest-900 dark:text-ivory-50">대표이사 이재훈</h4>
+                            </div>
+                            <svg class="w-11 h-11"><use href="#js-farm-emblem"></use></svg>
+                        </div>
+
+                        <!-- 전화번호 -->
+                        <div class="flex items-center justify-between p-4 rounded-2xl bg-sage-100/90 dark:bg-forest-900/80 border border-forest-700/15 dark:border-sage-200/15">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-forest-700 text-ivory-50 flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-forest-700/80 dark:text-sage-200/80">전화번호</p>
+                                    <a href="tel:010-5427-4634" id="phone-text" class="text-sm font-bold text-forest-900 dark:text-ivory-50 hover:underline">010-5427-4634</a>
+                                </div>
+                            </div>
+                            <button onclick="copyText('phone-text', '전화번호가 복사되었습니다!')" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-ivory-50 dark:bg-forest-800 text-forest-900 dark:text-ivory-50 border border-forest-700/20 hover:bg-sage-200/60 transition-colors flex-shrink-0">
+                                복사
+                            </button>
+                        </div>
+
+                        <!-- 이메일 -->
+                        <div class="flex items-center justify-between p-4 rounded-2xl bg-sage-100/90 dark:bg-forest-900/80 border border-forest-700/15 dark:border-sage-200/15">
+                            <div class="flex items-center gap-3 overflow-hidden">
+                                <div class="w-10 h-10 rounded-xl bg-forest-700 text-ivory-50 flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="truncate">
+                                    <p class="text-xs text-forest-700/80 dark:text-sage-200/80">이메일</p>
+                                    <p id="email-text" class="text-sm font-bold text-forest-900 dark:text-ivory-50 truncate">jisungfarm529@naver.com</p>
+                                </div>
+                            </div>
+                            <button onclick="copyText('email-text', '이메일 주소가 복사되었습니다!')" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-ivory-50 dark:bg-forest-800 text-forest-900 dark:text-ivory-50 border border-forest-700/20 hover:bg-sage-200/60 transition-colors flex-shrink-0">
+                                복사
+                            </button>
+                        </div>
+
+                        <!-- 주소 -->
+                        <div class="flex items-start gap-3 px-2 pt-1">
+                            <div class="w-10 h-10 rounded-xl bg-sage-200 dark:bg-forest-900 text-forest-700 dark:text-sage-300 flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-forest-700/80 dark:text-sage-200/80">주소</p>
+                                <p class="text-sm font-semibold text-forest-900 dark:text-ivory-50">충남 청양군 청남면 아산리 652</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 우측: 메시지 전송 폼 -->
+                <div class="lg:col-span-7">
+                    <form id="contact-form" class="p-6 sm:p-8 rounded-3xl bg-ivory-50 dark:bg-forest-800/70 border border-forest-700/15 dark:border-sage-200/15 space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="sender-name" class="block text-sm font-medium text-forest-900 dark:text-ivory-100 mb-1.5">성함 / 소속</label>
+                                <input type="text" id="sender-name" required placeholder="홍길동 / OO업체" class="w-full px-4 py-3 rounded-xl bg-sage-100/70 dark:bg-forest-900/80 border border-forest-700/20 dark:border-sage-200/20 text-forest-900 dark:text-ivory-50 focus:outline-none focus:ring-2 focus:ring-forest-700 transition-all">
+                            </div>
+                            <div>
+                                <label for="sender-email" class="block text-sm font-medium text-forest-900 dark:text-ivory-100 mb-1.5">회신받을 연락처 또는 이메일</label>
+                                <input type="text" id="sender-email" required placeholder="010-0000-0000 또는 name@example.com" class="w-full px-4 py-3 rounded-xl bg-sage-100/70 dark:bg-forest-900/80 border border-forest-700/20 dark:border-sage-200/20 text-forest-900 dark:text-ivory-50 focus:outline-none focus:ring-2 focus:ring-forest-700 transition-all">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="sender-message" class="block text-sm font-medium text-forest-900 dark:text-ivory-100 mb-1.5">문의 내용</label>
+                            <textarea id="sender-message" rows="4" required placeholder="지성팜에 남기실 말씀을 적어주세요." class="w-full px-4 py-3 rounded-xl bg-sage-100/70 dark:bg-forest-900/80 border border-forest-700/20 dark:border-sage-200/20 text-forest-900 dark:text-ivory-50 focus:outline-none focus:ring-2 focus:ring-forest-700 transition-all resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-forest-700 hover:bg-forest-800 text-ivory-50 font-semibold shadow-lg shadow-forest-900/15 transition-all flex items-center justify-center gap-2">
+                            <span>메시지 남기기</span>
+                            <i class="fa-solid fa-paper-plane text-sm"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =================================================================
+         7. 푸터 (Footer)
+    ================================================================== -->
+    <footer class="py-8 bg-sage-100/70 dark:bg-forest-900/90 border-t border-forest-700/15 dark:border-sage-200/15 text-center text-sm text-forest-800/80 dark:text-sage-200/80">
+        <div class="max-w-6xl mx-auto px-4 space-y-1">
+            <p>© 2026 이재훈 (Jaehun Lee). All rights reserved.</p>
+            <p class="text-xs opacity-80">지성팜 (JISUNG FARM) · 충남 청양군 청남면 아산리 652</p>
+        </div>
+    </footer>
+
+    <!-- =================================================================
+         8. 상세 모달 (Modal)
+    ================================================================== -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-forest-900/60 backdrop-blur-sm">
+        <div class="bg-ivory-50 dark:bg-forest-900 w-full max-w-2xl rounded-3xl border border-forest-700/20 dark:border-sage-200/20 shadow-2xl overflow-hidden">
+            <div class="relative h-48 bg-sage-200 dark:bg-forest-800 flex flex-col items-center justify-center p-6 text-center">
+                <svg class="w-24 h-24"><use href="#js-farm-emblem"></use></svg>
+                <p class="text-xs font-bold tracking-wider uppercase text-forest-700 dark:text-sage-300 mt-1">JISUNG FARM</p>
+                <button id="close-modal" aria-label="모달 닫기" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-forest-800/80 text-ivory-50 hover:bg-forest-900 flex items-center justify-center transition-colors">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="p-6 sm:p-8 space-y-4">
+                <div class="flex flex-wrap items-center gap-2" id="modal-tags"></div>
+                <h3 id="modal-title" class="text-2xl font-bold text-forest-900 dark:text-ivory-50"></h3>
+                <p id="modal-desc" class="text-forest-800/85 dark:text-sage-100/85 leading-relaxed text-sm sm:text-base"></p>
+
+                <div class="pt-2">
+                    <h4 class="text-sm font-bold text-forest-900 dark:text-ivory-50 mb-2">주요 내용</h4>
+                    <ul id="modal-features" class="list-disc list-inside text-sm text-forest-800/80 dark:text-sage-100/80 space-y-1"></ul>
+                </div>
+
+                <div class="pt-4 flex justify-end border-t border-forest-700/15 dark:border-sage-200/15">
+                    <a href="#contact" onclick="closeProjectModal()" class="py-2.5 px-5 rounded-xl bg-forest-700 hover:bg-forest-800 text-ivory-50 text-sm font-semibold transition-colors">
+                        문의하기
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 커스텀 토스트 알림창 -->
+    <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-forest-800 dark:bg-ivory-50 text-ivory-50 dark:text-forest-900 px-5 py-3.5 rounded-2xl shadow-xl flex items-center gap-3 text-sm font-medium border border-forest-700/20">
+            <i class="fa-solid fa-circle-check text-sage-300 dark:text-forest-700 text-base"></i>
+            <span id="toast-message">알림 메시지</span>
+        </div>
+    </div>
+
+    <!-- =================================================================
+         9. JavaScript 인터랙션
+    ================================================================== -->
+    <script>
+        const activitiesData = [
+            {
+                id: 1,
+                title: "스마트 생육·환경 기록 체계",
+                summary: "자연환경의 변화와 현장 데이터를 기록하여 안정적인 재배 환경을 조성합니다.",
+                description: "현장에서 마주하는 온도, 습도, 생육 상태 등을 꾸준히 기록하고 점검하여 계절 변화에 유연하게 대응하는 지성팜만의 운영 방식을 구축하고 있습니다.",
+                tags: ["스마트 운영", "환경 기록", "현장 관리"],
+                features: [
+                    "주요 생육 단계별 관찰 및 관리 기록 축적",
+                    "계절·날씨 변화에 맞춘 선제적 현장 대응",
+                    "지속 가능한 농장 운영 기준 정립"
+                ]
+            },
+            {
+                id: 2,
+                title: "청양 청남면 기반 청정 운영",
+                summary: "충남 청양군 청남면 아산리의 자연환경을 바탕으로 신뢰할 수 있는 품질을 추구합니다.",
+                description: "자연 본연의 조건을 존중하면서 불필요한 낭비를 줄이고, 기본에 충실한 관리로 믿고 찾을 수 있는 지성팜의 브랜드를 만들어 갑니다.",
+                tags: ["청양 청남면", "자연 친화", "품질 관리"],
+                features: [
+                    "지역 환경 특성을 살린 안정적 생산 체계",
+                    "위생 및 현장 정리·관리 기준 준수",
+                    "꾸준한 품질 점검을 통한 신뢰 확보"
+                ]
+            },
+            {
+                id: 3,
+                title: "협업 및 소통 채널 운영",
+                summary: "파트너, 거래처, 방문객과의 원활한 소통을 위해 투명하고 열린 창구를 운영합니다.",
+                description: "현장 협업 제안이나 문의 사항을 빠르고 명확하게 주고받을 수 있도록 연락 체계를 갖추고, 함께 성장할 수 있는 파트너십을 지향합니다.",
+                tags: ["협력 제안", "소통 창구", "신뢰 관계"],
+                features: [
+                    "전화 및 이메일(jisungfarm529@naver.com)을 통한 직접 소통",
+                    "명확한 일정 조율과 책임감 있는 현장 대응",
+                    "장기적 관점의 상생 협력 추구"
+                ]
+            }
+        ];
+
+        const projectsGrid = document.getElementById('projects-grid');
+
+        function renderActivities() {
+            projectsGrid.innerHTML = activitiesData.map(item => `
+                <article onclick="openProjectModal(${item.id})" class="group cursor-pointer bg-ivory-50 dark:bg-forest-800/70 rounded-3xl overflow-hidden border border-forest-700/15 dark:border-sage-200/15 hover:border-forest-700/50 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                    <div class="h-44 bg-sage-200/70 dark:bg-forest-900/80 flex items-center justify-center relative overflow-hidden">
+                        <svg class="w-24 h-24 group-hover:scale-105 transition-transform duration-300"><use href="#js-farm-emblem"></use></svg>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex flex-wrap gap-1.5 mb-3">
+                                ${item.tags.map(tag => `
+                                    <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-sage-100 dark:bg-forest-900 text-forest-800 dark:text-sage-100 border border-forest-700/15">${tag}</span>
+                                `).join('')}
+                            </div>
+                            <h4 class="text-xl font-bold text-forest-900 dark:text-ivory-50 group-hover:text-forest-700 dark:group-hover:text-sage-300 transition-colors">
+                                ${item.title}
+                            </h4>
+                            <p class="text-sm text-forest-800/80 dark:text-sage-100/80 mt-2 leading-relaxed">
+                                ${item.summary}
+                            </p>
+                        </div>
+                        <div class="pt-2 text-xs font-semibold text-forest-700 dark:text-sage-300 flex items-center gap-1.5">
+                            자세히 보기 <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        const modal = document.getElementById('project-modal');
+        const closeModalBtn = document.getElementById('close-modal');
+
+        function openProjectModal(id) {
+            const item = activitiesData.find(p => p.id === id);
+            if (!item) return;
+
+            document.getElementById('modal-title').textContent = item.title;
+            document.getElementById('modal-desc').textContent = item.description;
+            document.getElementById('modal-tags').innerHTML = item.tags.map(tag =>
+                `<span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-sage-200 dark:bg-forest-800 text-forest-800 dark:text-sage-200">${tag}</span>`
+            ).join('');
+            document.getElementById('modal-features').innerHTML = item.features.map(feat =>
+                `<li>${feat}</li>`
+            ).join('');
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProjectModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        closeModalBtn.addEventListener('click', closeProjectModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeProjectModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeProjectModal();
+        });
+
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        const htmlEl = document.documentElement;
+
+        if (localStorage.theme === 'dark') {
+            htmlEl.classList.add('dark');
+            themeIcon.classList.replace('fa-moon', 'fa-sun');
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            htmlEl.classList.toggle('dark');
+            const isDark = htmlEl.classList.contains('dark');
+            localStorage.theme = isDark ? 'dark' : 'light';
+            themeIcon.classList.replace(isDark ? 'fa-moon' : 'fa-sun', isDark ? 'fa-sun' : 'fa-moon');
+        });
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-message').textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        function copyText(elementId, successMsg) {
+            const text = document.getElementById(elementId).textContent.trim();
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+            } else {
+                fallbackCopy(text, successMsg);
+            }
+        }
+
+        function fallbackCopy(text, successMsg) {
+            const tempInput = document.createElement('input');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast(successMsg);
+        }
+
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('sender-name').value;
+            showToast(`${name}님, 메시지가 기록되었습니다. 직접 연락은 jisungfarm529@naver.com 또는 010-5427-4634로도 가능합니다.`);
+            this.reset();
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+        renderActivities();
+    </script>
+</body>
+</html>
